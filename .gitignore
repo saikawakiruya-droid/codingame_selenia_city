@@ -1,0 +1,6 @@
+logs/
+__pycache__/
+simulator/build/
+simulator/out/
+# 公開 referee の取得先(ライセンス表記が無いので git に入れない。取り直せる)
+referee/
